@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Mis Tareas</h1>
+
+<div class="container">
+
+  <input type="text" id="titulo" placeholder="Nueva tarea">
+
+  <select id="estado">
+    <option value="pendiente">Pendiente</option>
+    <option value="en progreso">En progreso</option>
+    <option value="completada">Completada</option>
+  </select>
+
+  <button onclick="crearTarea()">Agregar</button>
+
+  <h3>Filtrar</h3>
+  <select id="filtro" onchange="filtrarTareas()">
+    <option value="todas">Todas</option>
+    <option value="pendiente">Pendiente</option>
+    <option value="en progreso">En progreso</option>
+    <option value="completada">Completada</option>
+  </select>
+
+  <p id="contador"></p>
+
+  <ul id="listaTareas"></ul>
+
+  <button onclick="logout()">Cerrar sesión</button>
+</div>
+
+<script type="module">
+  import { crearTarea, eliminarTarea, filtrarTareas, iniciarDashboard } from './task.js';
+  import { logout } from './auth.js';
+
+  window.crearTarea = crearTarea;
+  window.eliminarTarea = eliminarTarea;
+  window.filtrarTareas = filtrarTareas;
+  window.logout = logout;
+
+  iniciarDashboard();
+</script>
+
+</body>
+</html>

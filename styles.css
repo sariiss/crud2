@@ -1,0 +1,33 @@
+body {
+  font-family: Arial;
+  background: #121212;
+  color: white;
+  text-align: center;
+}
+
+.container {
+  margin: auto;
+  width: 300px;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #00c896;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+li {
+  list-style: none;
+  margin: 10px 0;
+  background: #1e1e1e;
+  padding: 10px;
+}
